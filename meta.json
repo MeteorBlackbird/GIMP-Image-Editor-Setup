@@ -1,0 +1,21 @@
+{
+  "repo": "gimp-image-editor-setup",
+  "product": "GIMP Image Editor",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "gimp-image-editor",
+    "gimp-image-editor-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "GIMP Image Editor Setup"
+}
